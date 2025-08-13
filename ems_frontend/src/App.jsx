@@ -7,6 +7,7 @@ import EmployeeList from './components/EmployeeList';
 import AddEmployee from './components/AddEmployee';
 import EditEmployee from './components/EditEmployee';
 import AIDashboard from './ai/AIDashboard.tsx';
+import ChartBot from './ai/ChartBot.tsx';
 
 const App = () => {
   return (
@@ -17,6 +18,7 @@ const App = () => {
         <Route path="/add-employee" element={<AddEmployee />} />
         <Route path="/edit-employee/:id" element={<EditEmployee />} />
         <Route path="/ai-dashboard" element={<AIDashboard />} />
+        <Route path="/chart-bot" element={<ChartBot />} />
       </Routes>
     </Router>
   );
