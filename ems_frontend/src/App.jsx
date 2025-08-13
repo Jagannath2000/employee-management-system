@@ -6,6 +6,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import EmployeeList from './components/EmployeeList';
 import AddEmployee from './components/AddEmployee';
 import EditEmployee from './components/EditEmployee';
+import AIDashboard from './ai/AIDashboard.tsx';
 
 const App = () => {
   return (
@@ -15,6 +16,7 @@ const App = () => {
         <Route path="/employees" element={<EmployeeList />} />
         <Route path="/add-employee" element={<AddEmployee />} />
         <Route path="/edit-employee/:id" element={<EditEmployee />} />
+        <Route path="/ai-dashboard" element={<AIDashboard />} />
       </Routes>
     </Router>
   );
